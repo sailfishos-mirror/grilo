@@ -2,13 +2,13 @@
 # Copyright (C) 2013 grilo's COPYRIGHT HOLDER
 # This file is distributed under the same license as the grilo package.
 # Gil Forcada <gilforcada@guifi.net>, 2013.
-#
+# Xavi Ivars <xavi.ivars@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: grilo master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/grilo/issues/\n"
-"POT-Creation-Date: 2025-03-20 18:11+0000\n"
-"PO-Revision-Date: 2026-07-17 22:10+0000\n"
+"POT-Creation-Date: 2026-11-21 13:28+0000\n"
+"PO-Revision-Date: 2026-11-30 12:02+0000\n"
 "Last-Translator: Xavi Ivars <xavi.ivars@gmail.com>\n"
 "Language-Team: Catalan <tradgnome@softcatala.org>\n"
 "Language: ca@valencia\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Minairó 0.1.0\n"
+"X-Generator: Minairó 1.16.0\n"
 
 #: libs/net/grl-net-mock.c:93
 msgid "No mock definition found"
@@ -99,90 +99,80 @@ msgstr "Mostra les opcions del Grilo"
 #: src/grl-multiple.c:134
 #, c-format
 msgid "No searchable sources available"
-msgstr "No hi ha cap font a la que es puguen fer cerques"
+msgstr "No hi ha cap font a la qual es puguen fer cerques"
 
 #: src/grl-multiple.c:511
 #, c-format
-#| msgid "Could not resolve media for URI '%s'"
 msgid "Could not resolve media for URI “%s”"
 msgstr "No s'ha pogut resoldre el medi per a l'URI «%s»"
 
-#: src/grl-registry.c:499 src/grl-registry.c:1538
+#: src/grl-registry.c:498 src/grl-registry.c:1537
 #, c-format
-#| msgid "Plugin '%s' is already loaded"
 msgid "Plugin “%s” is already loaded"
 msgstr "Ja està carregat el connector «%s»"
 
-#: src/grl-registry.c:523
+#: src/grl-registry.c:522
 #, c-format
 msgid "Failed to initialize plugin from %s"
 msgstr "No s'ha pogut inicialitzar el connector des de %s"
 
-#: src/grl-registry.c:565
+#: src/grl-registry.c:564
 #, c-format
-#| msgid "Metadata key '%s' already registered in different format"
 msgid "Metadata key “%s” already registered in different format"
 msgstr "La clau de metadades «%s» ja està registrada en un format diferent"
 
-#: src/grl-registry.c:578
+#: src/grl-registry.c:577
 #, c-format
-#| msgid "Metadata key '%s' cannot be registered"
 msgid "Metadata key “%s” cannot be registered"
 msgstr "No es pot registrar la clau de metadades «%s»"
 
-#: src/grl-registry.c:1144
+#: src/grl-registry.c:1143
 #, c-format
-#| msgid "Source with id '%s' was not found"
 msgid "Source with id “%s” was not found"
 msgstr "No s'ha trobat la font amb l'identificador «%s»"
 
-#: src/grl-registry.c:1218
+#: src/grl-registry.c:1217
 #, c-format
 msgid "Failed to load plugin from %s"
 msgstr "No s'ha pogut carregar el connector des de %s"
 
-#: src/grl-registry.c:1227
+#: src/grl-registry.c:1226
 #, c-format
 msgid "Invalid plugin file %s"
 msgstr "El fitxer de connector %s no és vàlid"
 
-#: src/grl-registry.c:1238
+#: src/grl-registry.c:1237
 #, c-format
-#| msgid "'%s' is not a valid plugin file"
 msgid "“%s” is not a valid plugin file"
 msgstr "El fitxer de connector «%s» no és vàlid"
 
-#: src/grl-registry.c:1257
+#: src/grl-registry.c:1256
 #, c-format
-#| msgid "Plugin '%s' already exists"
 msgid "Plugin “%s” already exists"
 msgstr "Ja existeix el connector «%s»"
 
-#: src/grl-registry.c:1420
+#: src/grl-registry.c:1419
 #, c-format
 msgid "Invalid path %s"
 msgstr "El camí %s no és vàlid"
 
-#: src/grl-registry.c:1487
+#: src/grl-registry.c:1486
 #, c-format
 msgid "All configured plugin paths are invalid"
 msgstr "No hi ha cap camí a connectors configurat que siga vàlid"
 
-#: src/grl-registry.c:1527
+#: src/grl-registry.c:1526
 #, c-format
-#| msgid "Plugin '%s' not available"
 msgid "Plugin “%s” not available"
 msgstr "El connector «%s» no està disponible"
 
-#: src/grl-registry.c:1755
+#: src/grl-registry.c:1754
 #, c-format
-#| msgid "Plugin not found: '%s'"
 msgid "Plugin not found: “%s”"
 msgstr "No s'ha trobat el connector: «%s»"
 
-#: src/grl-registry.c:2066
+#: src/grl-registry.c:2065
 #, c-format
-#| msgid "Plugin configuration does not contain 'plugin-id' reference"
 msgid "Plugin configuration does not contain “plugin-id” reference"
 msgstr "A la configuració del connector li falta la referència «plugin-id»"
 
@@ -198,6 +188,5 @@ msgstr "No hi ha cap clau, de les especificades, que s'hi puga escriure"
 
 #: src/grl-source.c:4191
 #, c-format
-#| msgid "Media has no 'id', cannot remove"
 msgid "Media has no “id”, cannot remove"
 msgstr "El medi no té «id», no es pot suprimir"
